@@ -21,9 +21,9 @@ modeling).
 
 | File | Description |
 |---|---|
-| `data/application_data.csv` | Client info at the time of loan application (incl. `TARGET`) |
-| `data/previous_application.csv` | Each client's previous loan application history |
-| `data/columns_description.csv` | Data dictionary for every column |
+| `application_data.csv` | Client info at the time of loan application (incl. `TARGET`) |
+| `previous_application.csv` | Each client's previous loan application history |
+| `columns_description.csv` | Data dictionary for every column |
 
 > This repo ships a reduced sample (~5,000 rows) of the original Home
 > Credit-style dataset so the notebook runs fast and stays under GitHub's
@@ -96,8 +96,8 @@ population-level statistics — see the notebook's conclusion for caveats.)*
 
 | | |
 |---|---|
-| ![Target imbalance](images/target_imbalance.png) | ![Missing values](images/missing_values.png) |
-| ![Default rate by category](images/default_rate_categorical.png) | ![Correlation heatmap](images/correlation_heatmap.png) |
+| ![Target imbalance](target_imbalance.png) | ![Missing values](missing_values.png) |
+| ![Default rate by category](default_rate_categorical.png) | ![Correlation heatmap](correlation_heatmap.png) |
 
 ## Recommendation
 
